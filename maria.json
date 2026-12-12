@@ -1,0 +1,31 @@
+{
+  "id": "maria",
+  "nome": "Maria",
+  "papel": "personagem-chave (resgatada por Beni; jogável no cooperativo)",
+  "jogo": "Beni & a Lâmina de Sakura",
+  "sprite": {
+    "largura": 30,
+    "altura": 46,
+    "direcoes": ["baixo", "cima", "esquerda", "direita"],
+    "silhueta": "postura leve, traços expressivos"
+  },
+  "aparencia": {
+    "pele": { "base": "#C68B59", "luz": "#E0A978", "sombra": "#9A6338", "tom": "parda, dourada/caramelo" },
+    "cabelo": {
+      "estilo": "cacheado volumoso, cachos definidos em grupos arredondados de 2 a 3 pixels",
+      "raiz": "#1C1B20",
+      "cachos": "#E8C468",
+      "brilho": "#F7E29C",
+      "detalhe": "raiz preta bem marcada junto ao couro cabeludo; cachos loiros se abrindo nas mechas e pontas"
+    },
+    "acessorios": {
+      "fita": { "cor": "#F4A6B8", "nome": "rosa-sakura", "onde": "presa em parte dos cachos" },
+      "bolsa": "couro marrom",
+      "caderno": "azul-petróleo"
+    },
+    "roupa": {
+      "quimono": "marfim e azul-claro",
+      "barra": "verde-água"
+    }
+  }
+}

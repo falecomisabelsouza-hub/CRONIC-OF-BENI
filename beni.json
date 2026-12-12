@@ -1,0 +1,35 @@
+{
+  "id": "beni",
+  "nome": "Beni",
+  "papel": "protagonista",
+  "jogo": "Beni & a Lâmina de Sakura",
+  "sprite": {
+    "largura": 32,
+    "altura": 48,
+    "direcoes": ["baixo", "cima", "esquerda", "direita"],
+    "silhueta": "ágil, cabeça levemente grande para expressões legíveis"
+  },
+  "aparencia": {
+    "cabelo": {
+      "estilo": "curto e leve, franja curta",
+      "base": "#B88B5A",
+      "sombra": "#8A653E",
+      "mechas": { "cor": "#F4F6F8", "detalhe": "aglomerados de 1 a 2 pixels nas pontas e na franja" }
+    },
+    "oculos": {
+      "formato": "redondos ou levemente quadrados",
+      "linha": "#3A3F47",
+      "espessura_px": 1,
+      "reflexo": "#D8F3FF",
+      "reflexo_px": 1
+    },
+    "olhos": "escuros, atrás das lentes, ar amigável e focado",
+    "roupa": {
+      "haori": { "base": "#4F775A", "sombra": "#2D4735", "luz": "#7CA385" },
+      "tunica": "#F2E8D5",
+      "faixa": "ocre",
+      "hakama": "cinza-ardósia"
+    },
+    "arma": "espada de bambu temperado"
+  }
+}
